@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Exclusive Portfolio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="page-home page-home--v2">
+    <header class="nav" data-nav>
+      <div class="container nav__bar">
+        <a class="brand" href="./index.html">WATER</a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="nav-panel"
+          aria-label="Open menu"
+        >
+          ≡
+        </button>
+
+        <nav class="nav__panel" id="nav-panel" data-nav-panel aria-label="Main navigation">
+          <div class="nav__panel-inner">
+            <a class="nav__link" href="#works">作品 / Works</a>
+            <a class="nav__link" href="#about">关于 / About</a>
+            <a class="nav__link" href="#contact">联系 / Contact</a>
+            <a class="nav__cta" href="#contact">Collab</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section home-hero" id="top">
+        <div class="container">
+          <div class="home-hero__grid">
+            <div class="home-hero__copy">
+              <div class="home-hero__kicker">视觉传达 / VISUAL COMMUNICATION</div>
+              <h1 class="home-hero__title">
+                <span class="home-hero__title-zh">以设计建立共鸣</span>
+                <span class="home-hero__title-en">DESIGN BUILDS COMMON GROUND</span>
+              </h1>
+              <p class="home-hero__desc">
+                作品聚焦酒类与产品视觉系统：包装、标签、陈列与传播。向下滚动浏览，点击进入详情页查看更多图片与介绍。
+              </p>
+            </div>
+
+            <div class="home-hero__side">
+              <div class="home-hero__meta">
+                <div class="home-hero__meta-row">
+                  <span class="home-hero__meta-k">Focus</span>
+                  <span class="home-hero__meta-v">Wine / Product</span>
+                </div>
+                <div class="home-hero__meta-row">
+                  <span class="home-hero__meta-k">Output</span>
+                  <span class="home-hero__meta-v">Branding · Packaging · Visual</span>
+                </div>
+                <div class="home-hero__meta-row">
+                  <span class="home-hero__meta-k">Note</span>
+                  <span class="home-hero__meta-v">Color-safe presentation</span>
+                </div>
+              </div>
+              <a class="home-hero__cta" href="#works">向下滚动 / Scroll</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="works">
+        <div class="container">
+          <div class="works-titlebar">
+            <h2 class="works-titlebar__title">Works</h2>
+          </div>
+
+          <div class="works-filters">
+            <div class="works-filters__left">
+              <span class="works-filters__cn">分类</span>
+              <span class="works-filters__en">CATEGORIES</span>
+            </div>
+            <div class="works-filters__right" data-work-filters></div>
+          </div>
+
+          <div class="works-grid" data-work-grid>
+            <noscript>
+              <div class="works-noscript">
+                JavaScript is disabled. The gallery will show static previews only.
+              </div>
+            </noscript>
+          </div>
+        </div>
+      </section>
+
+      <section class="section footnote" id="about">
+        <div class="container">
+          <div class="footnote__grid">
+            <div class="footnote__block">
+              <p class="footnote__kicker">ABOUT / 关于</p>
+              <p class="footnote__title">WATER</p>
+              <p class="footnote__text">
+                酒类与产品视觉传达方向，覆盖包装与标签系统、品牌规范、产品摄影与传播物料。强调信息层级与视觉节奏，保证色彩呈现稳定。
+              </p>
+            </div>
+
+            <div class="footnote__block" id="rights">
+              <p class="footnote__kicker">RIGHTS / 版权</p>
+              <p class="footnote__title">Usage note</p>
+              <p class="footnote__text">
+                本站用于个人作品集效果演示。示例图片来自119.23.226.200:4023/works OCD甲骨文设计。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <p class="eyebrow">Contact</p>
+          <h2 class="h2">Get in touch</h2>
+          <p class="lead">Replace these links with your email and social profiles.</p>
+          <div class="tags">
+            <a class="tag" href="mailto:you@email.com">you@email.com</a>
+            <a class="tag" href="https://behance.net/" target="_blank" rel="noreferrer">Behance</a>
+            <a class="tag" href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">© <span data-year></span> YOURNAME</div>
+    </footer>
+
+    <div class="cursor-ui" data-cursor-ui aria-hidden="true">
+      <div class="cursor-ui__ring"></div>
+      <div class="cursor-ui__dot"></div>
+      <div class="cursor-ui__label">查看</div>
+      <div class="cursor-ui__trail" data-cursor-trail>
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="viewer" data-viewer hidden>
+      <div class="viewer__backdrop" data-viewer-close></div>
+      <div class="viewer__panel" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="viewer__close" type="button" data-viewer-close aria-label="Close">×</button>
+        <div class="viewer__stage" data-viewer-stage>
+          <img class="viewer__img" alt="" data-viewer-img />
+        </div>
+        <div class="viewer__bar">
+          <div class="viewer__left">
+            <button class="viewer__btn" type="button" data-viewer-prev aria-label="Previous">Prev</button>
+            <button class="viewer__btn" type="button" data-viewer-next aria-label="Next">Next</button>
+          </div>
+          <div class="viewer__mid" data-viewer-meta></div>
+          <div class="viewer__right">
+            <button class="viewer__btn" type="button" data-viewer-zoomout aria-label="Zoom out">−</button>
+            <button class="viewer__btn" type="button" data-viewer-zoomin aria-label="Zoom in">+</button>
+            <button class="viewer__btn" type="button" data-viewer-rotate aria-label="Rotate">⟲</button>
+            <button class="viewer__btn" type="button" data-viewer-reset aria-label="Reset">Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
